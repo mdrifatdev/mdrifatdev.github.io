@@ -256,3 +256,10 @@ p .btn{margin:0 10px 12px 0}
   nav.main{display:none}
 }
 @media print{.floatnav{display:none!important}}
+/* darker glass for readability + lighter CV link on mobile */
+.floatnav{background:rgba(23,20,16,.86)}
+@media (max-width:860px){
+  .cta .btn{padding:12px 18px}
+  .cta .btn[href="cv.html"]{flex:1 0 100%;text-align:center;background:none;
+    border:0;box-shadow:none;padding:4px;text-decoration:underline;min-height:44px}
+}
