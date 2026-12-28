@@ -111,6 +111,7 @@ section{padding:76px 0 8px}
 .block.cream{background:var(--cream)}
 .block h3{font-size:clamp(1.7rem,3.6vw,2.5rem);margin-bottom:14px}
 .block a{font-weight:800}
+.block .btn{margin:0 10px 12px 0}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .note{border:2px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--cream)}
