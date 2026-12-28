@@ -23,8 +23,11 @@
     <meta name="theme-color" content="#f3eee3" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Hind+Siliguri:wght@500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css?v=20261228-3" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Hind+Siliguri:wght@500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <meta property="og:image" content="https://avatars.githubusercontent.com/u/120236681?v=4" />
+    <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/120236681?v=4" />
+    <link rel="stylesheet" href="style.css?v=20261228-4" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -40,6 +43,7 @@
         "এমডি রিফাত"
       ],
       "url": "https://mdrifat.me/",
+      "image": "https://avatars.githubusercontent.com/u/120236681?v=4",
       "email": "mailto:mdrifatdevs@gmail.com",
       "description": "Final-semester Diploma in Textile Engineering student from Rangpur, Bangladesh, learning garment CAD and pattern making and building textile tools with JavaScript.",
       "address": {
@@ -96,17 +100,18 @@
 }
     </script>
   </head><body>
+  <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="wrap bar">
       <a class="logo" href="index.html"><span class="mark">MR</span>
         <span>Md Rifat<small>mdrifatdev · Rangpur</small></span></a>
-      <nav class="main" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="garment-cad.html">Garment CAD</a><a href="contact.html">Contact</a></nav>
-      <span class="lang"><a href="index.html" class="on">EN</a><a href="bn.html">বাংলা</a></span>
+      <span class="lang" role="group" aria-label="Language"><a href="index.html" class="on">EN</a><a href="bn.html">বাংলা</a></span>
+      <nav class="main" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="garment-cad.html">CAD</a><a href="contact.html">Contact</a></nav>
     </div>
   </header>
-  <main>
+  <main id="main">
     <div class="hero"><div class="wrap">
-      <div class="kicker"><span class="dot"></span>
+      <div class="kicker">
         <span class="mono" style="color:var(--brick)">Open to CAD trainee &amp; junior JavaScript roles</span>
       </div>
       <h1>Md <span class="outline">Rifat</span></h1>
@@ -117,7 +122,6 @@
           <div class="cta">
             <a class="btn primary" href="projects.html">View projects</a>
             <a class="btn" href="contact.html">Contact me</a>
-            <a class="btn brick" href="bn.html" lang="bn">বাংলায় পড়ুন</a>
           </div>
           <p class="sub">I'm <strong>Md Rifat</strong>, known online as <strong>mdrifatdev</strong> —
             a final-semester Diploma in Textile Engineering student (Fabric Manufacturing) at
@@ -174,30 +178,30 @@
       <div class="sec-head"><span class="no">02</span><h2>Selected work</h2>
         <p>Apps and tools I built and published — every one solves a textile problem I met myself.</p></div>
       <div class="proj">
-        <a class="row" href="https://github.com/mdrifatdev/TexCalc-Flutter" target="_blank" rel="noreferrer">
+        <article class="row">
           <span class="idx">01</span>
           <span><h3>TexCalc</h3><span class="desc" style="display:block">Bilingual Bangla/English textile calculator for Android — 67 calculators across spinning, weaving, knitting, dyeing and garments. Fully offline.</span>
-          <span class="tags"><span class="tag">Flutter</span><span class="tag">Textile engineering</span><span class="tag">Offline</span></span></span>
-          <span class="go">↗</span>
-        </a>
-        <a class="row" href="https://github.com/mdrifatdev/Pattern-Learn" target="_blank" rel="noreferrer">
+          <span class="tags"><span class="tag">Flutter</span><span class="tag">Textile engineering</span><span class="tag">Offline</span></span>
+          <span class="actions"><a class="main" href="https://github.com/mdrifatdev/TexCalc-Flutter/releases" target="_blank" rel="noreferrer">Download APK ↗</a><a class="" href="https://github.com/mdrifatdev/TexCalc-Flutter" target="_blank" rel="noreferrer">GitHub ↗</a></span></span>
+        </article>
+        <article class="row">
           <span class="idx">02</span>
           <span><h3>PatternLearn</h3><span class="desc" style="display:block">Garment pattern making taught from zero in Bangla — drafting lessons, hands-on practice modes, CAD cheat sheets and factory English. v1.8.0, fully offline.</span>
-          <span class="tags"><span class="tag">Flutter</span><span class="tag">Pattern making</span><span class="tag">Garment CAD</span></span></span>
-          <span class="go">↗</span>
-        </a>
-        <a class="row" href="https://knit-simulator.vercel.app" target="_blank" rel="noreferrer">
+          <span class="tags"><span class="tag">Flutter</span><span class="tag">Pattern making</span><span class="tag">Garment CAD</span></span>
+          <span class="actions"><a class="main" href="https://github.com/mdrifatdev/Pattern-Learn/releases" target="_blank" rel="noreferrer">Download APK ↗</a><a class="" href="https://github.com/mdrifatdev/Pattern-Learn" target="_blank" rel="noreferrer">GitHub ↗</a></span></span>
+        </article>
+        <article class="row">
           <span class="idx">03</span>
           <span><h3>KnitSim</h3><span class="desc" style="display:block">Interactive circular-knitting simulator and textile workbench — 2D stitch map, real 3D fabric, yarn-path view and production calculators, in the browser.</span>
-          <span class="tags"><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">Knitting</span></span></span>
-          <span class="go">↗</span>
-        </a>
-        <a class="row" href="https://github.com/mdrifatdev/Namaz-Time" target="_blank" rel="noreferrer">
+          <span class="tags"><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">Knitting</span></span>
+          <span class="actions"><a class="main" href="https://knit-simulator.vercel.app" target="_blank" rel="noreferrer">Live demo ↗</a><a class="" href="https://github.com/mdrifatdev/Knit-Simulator" target="_blank" rel="noreferrer">GitHub ↗</a></span></span>
+        </article>
+        <article class="row">
           <span class="idx">04</span>
           <span><h3>Namaz Time</h3><span class="desc" style="display:block">Android prayer reminder with manually set prayer times, advance reminders and silent-mode scheduling. English only, offline, no ads. v2.2.5.</span>
-          <span class="tags"><span class="tag">Android</span><span class="tag">Kotlin</span><span class="tag">Offline</span></span></span>
-          <span class="go">↗</span>
-        </a>
+          <span class="tags"><span class="tag">Android</span><span class="tag">Kotlin</span><span class="tag">Offline</span></span>
+          <span class="actions"><a class="main" href="https://github.com/mdrifatdev/Namaz-Time" target="_blank" rel="noreferrer">GitHub ↗</a></span></span>
+        </article>
       </div>
       <p style="margin-top:22px"><a class="btn" href="projects.html">All projects, with detail</a></p>
     </div></section>
@@ -222,11 +226,11 @@
 
     <section><div class="wrap">
       <div class="block teal">
-        <p class="mono" style="color:var(--marigold)">04 · Contact</p>
+        <p class="mono eyebrow-light">04 · Contact</p>
         <h3 style="margin-top:12px">Hiring a CAD trainee, or a junior JavaScript developer?</h3>
         <p style="max-width:60ch">I'm willing to relocate anywhere in Bangladesh and can join
           any time. The fastest way to reach me is email.</p>
-        <p style="margin-top:24px"><a class="btn" href="contact.html">Contact Md Rifat</a></p>
+        <p style="margin-top:24px"><a class="btn" href="contact.html">Contact Md Rifat</a> <a class="btn" href="cv.html">View CV</a></p>
       </div>
     </div></section>
   </main>
@@ -240,5 +244,16 @@
       </div>
     </div>
   </footer>
+  <script>
+  document.querySelectorAll("[data-copy]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var done=function(){var o=b.textContent;b.textContent="Copied ✓";
+        setTimeout(function(){b.textContent=o},1800)};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(b.dataset.copy).then(done,done);
+      }else{done()}
+    });
+  });
+  </script>
 </body>
 </html>
