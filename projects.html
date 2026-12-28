@@ -24,7 +24,7 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <meta property="og:image" content="https://avatars.githubusercontent.com/u/120236681?v=4" />
     <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/120236681?v=4" />
-    <link rel="stylesheet" href="style.css?v=20261228-16" />
+    <link rel="stylesheet" href="style.css?v=20261228-17" />
     <style>@media (max-width:860px){nav.main{display:none!important}}</style>
     <script type="application/ld+json">
 {
@@ -104,10 +104,10 @@
       <a class="logo" href="index.html" aria-label="Md Rifat — home"><span class="wordmark">Md <em>Rifat</em><i>.</i></span>
         <small>mdrifatdev · Rangpur</small></a>
       <span class="lang" role="group" aria-label="Language"><a href="index.html" class="on">EN</a><a href="bn.html">বাংলা</a></span>
-      <nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" aria-current="page">Projects</a><a href="garment-cad.html">CAD</a><a href="contact.html">Contact</a></nav>
+      <nav class="main" aria-label="Main"><a href="index.html?v=17">Home</a><a href="about.html?v=17">About</a><a href="projects.html?v=17" aria-current="page">Projects</a><a href="garment-cad.html?v=17">CAD</a><a href="contact.html?v=17">Contact</a></nav>
     </div>
   </header>
-  <nav class="floatnav" aria-label="Quick navigation"><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Home</span></a><a href="about.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>About</span></a><a href="projects.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg><span>Projects</span></a><a href="garment-cad.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L20 4"/><path d="M4 4h6M4 4v6M20 20h-6M20 20v-6"/></svg><span>CAD</span></a><a href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a></nav>
+  <nav class="floatnav" aria-label="Quick navigation"><a href="index.html?v=17"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Home</span></a><a href="about.html?v=17"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>About</span></a><a href="projects.html?v=17" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg><span>Projects</span></a><a href="garment-cad.html?v=17"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L20 4"/><path d="M4 4h6M4 4v6M20 20h-6M20 20v-6"/></svg><span>CAD</span></a><a href="contact.html?v=17"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a></nav>
   <main id="main">
     <div class="page-hero"><div class="wrap">
       <p class="mono" style="color:var(--brick)">Selected work — published, not promised</p>
@@ -175,12 +175,18 @@
   <script>
   var fn=document.querySelector(".floatnav"),ft;
   if(fn){
+    var ticking=false;
     var onScroll=function(){
-      fn.classList.add("compact");
+      if(!ticking){ticking=true;requestAnimationFrame(function(){
+        fn.classList.add("compact");ticking=false;
+      })}
       clearTimeout(ft);
       ft=setTimeout(function(){fn.classList.remove("compact")},380);
     };
-    window.addEventListener("scroll",onScroll,{passive:true});
+    ["scroll","touchmove","wheel"].forEach(function(e){
+      window.addEventListener(e,onScroll,{passive:true});
+      document.addEventListener(e,onScroll,{passive:true});
+    });
     fn.addEventListener("pointerenter",function(){fn.classList.remove("compact")});
   }
   document.querySelectorAll("[data-copy]").forEach(function(b){
