@@ -149,6 +149,19 @@ footer .sp{margin-left:auto;color:#b9ae97}
   .proj .go{display:none}
   .tl .item{grid-template-columns:1fr;gap:6px}
   .sec-head p{margin-left:0}
-  nav.main{margin-left:0}
   section{padding-top:56px}
+  /* compact mobile header: one slim row + one scrollable nav row */
+  .bar{padding:10px 0;gap:10px;flex-wrap:nowrap}
+  .logo{gap:9px;font-size:1rem;white-space:nowrap}
+  .logo .mark{width:36px;height:36px;font-size:.9rem;border-radius:9px 9px 9px 2px}
+  .logo small{display:none}
+  .lang{margin-left:auto;flex:none}
+  .lang a{padding:4px 11px;font-size:.82rem}
+  nav.main{order:3;flex-basis:100%;margin-left:0;flex-wrap:nowrap;overflow-x:auto;
+    scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+  nav.main::-webkit-scrollbar{display:none}
+  nav.main a{flex:none;font-size:.88rem;padding:6px 12px}
+  .bar{flex-wrap:wrap}
+  .hero{padding-top:40px}
+  .page-hero{padding-top:44px}
 }
