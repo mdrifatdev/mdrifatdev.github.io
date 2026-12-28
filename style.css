@@ -247,5 +247,11 @@ p .btn{margin:0 10px 12px 0}
   .floatnav a svg{width:19px;height:19px;stroke:currentColor;fill:none;
     stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
   .floatnav a[aria-current="page"]{background:var(--marigold);color:var(--ink)}
+  .floatnav{transition:transform .35s ease,opacity .35s ease,padding .35s ease}
+  .floatnav a{transition:padding .35s ease,min-height .35s ease}
+  .floatnav a span{transition:opacity .25s ease,max-height .35s ease;max-height:20px;overflow:hidden}
+  .floatnav.compact{transform:translateX(-50%) scale(.9);opacity:.94;padding:4px}
+  .floatnav.compact a{padding:6px 10px;min-height:40px}
+  .floatnav.compact a span{opacity:0;max-height:0}
 }
 @media print{.floatnav{display:none!important}}
