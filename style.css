@@ -253,5 +253,6 @@ p .btn{margin:0 10px 12px 0}
   .floatnav.compact{transform:translateX(-50%) scale(.9);opacity:.94;padding:4px}
   .floatnav.compact a{padding:6px 10px;min-height:40px}
   .floatnav.compact a span{opacity:0;max-height:0}
+  nav.main{display:none}
 }
 @media print{.floatnav{display:none!important}}
