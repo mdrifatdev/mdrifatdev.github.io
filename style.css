@@ -269,10 +269,7 @@ footer a.socicon:hover{background:var(--marigold);color:var(--ink);border-color:
 @media (max-width:860px){
   body{padding-bottom:0}
   footer{margin-top:56px;padding-bottom:calc(100px + env(safe-area-inset-bottom))}
-  footer{text-align:center}
-  footer .frow{justify-content:center}
-  footer .socrow{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
-  footer .sp{margin:0;flex-basis:100%}
+  footer .sp{margin:0;flex-basis:100%;text-align:center}
   .cta .btn{padding:12px 18px}
   .cta .btn[href="cv.html"]{flex:1 0 100%;text-align:center;background:none;
     border:0;box-shadow:none;padding:4px;text-decoration:underline;min-height:44px}
