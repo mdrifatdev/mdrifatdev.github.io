@@ -24,7 +24,7 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <meta property="og:image" content="https://avatars.githubusercontent.com/u/120236681?v=4" />
     <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/120236681?v=4" />
-    <link rel="stylesheet" href="style.css?v=20261228-15" />
+    <link rel="stylesheet" href="style.css?v=20261228-16" />
     <style>@media (max-width:860px){nav.main{display:none!important}}</style>
     <script type="application/ld+json">
 {
@@ -175,12 +175,13 @@
   <script>
   var fn=document.querySelector(".floatnav"),ft;
   if(fn){
-    var arm=function(){clearTimeout(ft);ft=setTimeout(function(){fn.classList.add("compact")},2600)};
-    var wake=function(){fn.classList.remove("compact");arm()};
-    ["scroll","touchstart","pointerdown"].forEach(function(e){
-      window.addEventListener(e,wake,{passive:true})});
-    fn.addEventListener("pointerenter",wake);
-    arm();
+    var onScroll=function(){
+      fn.classList.add("compact");
+      clearTimeout(ft);
+      ft=setTimeout(function(){fn.classList.remove("compact")},380);
+    };
+    window.addEventListener("scroll",onScroll,{passive:true});
+    fn.addEventListener("pointerenter",function(){fn.classList.remove("compact")});
   }
   document.querySelectorAll("[data-copy]").forEach(function(b){
     b.addEventListener("click",function(){
