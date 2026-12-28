@@ -267,6 +267,8 @@ footer a.socicon:hover{background:var(--marigold);color:var(--ink);border-color:
 /* darker glass for readability + lighter CV link on mobile */
 .floatnav{background:rgba(23,20,16,.86)}
 @media (max-width:860px){
+  body{padding-bottom:0}
+  footer{margin-top:56px;padding-bottom:calc(100px + env(safe-area-inset-bottom))}
   .cta .btn{padding:12px 18px}
   .cta .btn[href="cv.html"]{flex:1 0 100%;text-align:center;background:none;
     border:0;box-shadow:none;padding:4px;text-decoration:underline;min-height:44px}
